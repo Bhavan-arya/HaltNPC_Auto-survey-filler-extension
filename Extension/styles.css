@@ -1,0 +1,195 @@
+/* --- General Body & Font Styling --- */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    width: 300px;
+    padding: 16px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+}
+
+.container {
+    text-align: center;
+}
+
+/* --- Header Styling --- */
+h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 18px;
+    color: #1a202c;
+    font-weight: 600;
+}
+
+/* --- Choice Buttons Styling --- */
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.choice-btn {
+    padding: 10px;
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.choice-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Color-coded Buttons --- */
+.choice-btn[data-choice="Poor"] {
+    color: #e53e3e;
+}
+
+.choice-btn[data-choice="Average"] {
+    color: #dd6b20;
+}
+
+.choice-btn[data-choice="Good"] {
+    color: #38a169;
+}
+
+.choice-btn[data-choice="Very Good"] {
+    color: #3182ce;
+}
+
+.choice-btn[data-choice="Excellent"] {
+    color: #805ad5;
+}
+
+/* --- Selected State for Buttons --- */
+.choice-btn.selected {
+    color: #fff;
+    font-weight: 600;
+    transform: translateY(-2px);
+}
+
+.choice-btn.selected[data-choice="Poor"] {
+    background-color: #e53e3e;
+}
+
+.choice-btn.selected[data-choice="Average"] {
+    background-color: #dd6b20;
+}
+
+.choice-btn.selected[data-choice="Good"] {
+    background-color: #38a169;
+}
+
+.choice-btn.selected[data-choice="Very Good"] {
+    background-color: #3182ce;
+}
+
+.choice-btn.selected[data-choice="Excellent"] {
+    background-color: #805ad5;
+}
+
+
+/* --- Status & Selection Display --- */
+#selected-choice {
+    font-weight: bold;
+}
+
+/* --- Main "Go" Button Styling --- */
+#go-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #4a90e2, #50e3c2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 10px 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#go-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Auto-Repeat Toggle Styling --- */
+.auto-repeat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+}
+
+.auto-repeat span {
+    margin-left: 10px;
+    font-size: 14px;
+    color: #2d3748;
+}
+
+/* --- Status Message --- */
+#status-message {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #c53030;
+    min-height: 18px;
+    font-weight: 500;
+}
+
+/* --- Toggle Switch CSS --- */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+}
+
+.slider.round {
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 2px;
+    bottom: 2px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #4a90e2;
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}

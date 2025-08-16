@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Auto-Choice Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h3>Select an Answer</h3>
+        <div class="options">
+            <button class="choice-btn" data-choice="Poor">Poor</button>
+            <button class="choice-btn" data-choice="Average">Average</button>
+            <button class="choice-btn" data-choice="Good">Good</button>
+            <button class="choice-btn" data-choice="Very Good">Very Good</button>
+            <button class="choice-btn" data-choice="Excellent">Excellent</button>
+        </div>
+        <p>Your choice: <strong id="selected-choice">None</strong></p>
+        <button id="go-btn">Go</button>
+        <div class="auto-repeat">
+            <label class="switch">
+                <input type="checkbox" id="auto-repeat-toggle">
+                <span class="slider round"></span>
+            </label>
+            <span>Auto-repeat for next pages</span>
+        </div>
+        <p id="status-message"></p>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
